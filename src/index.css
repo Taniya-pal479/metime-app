@@ -1,0 +1,24 @@
+ @import "tailwindcss";
+ 
+
+@theme {
+  /* This creates the utility class 'bg-brand-pink' or 'text-brand-pink' */
+  --color-brand-pink: #FFC0B8; 
+  
+  /* This creates the utility class 'bg-brand-dark' or 'text-brand-dark' */
+  --color-brand-dark: #1A1A1A;
+
+  /* You can also add custom border radius to match Figma */
+  --radius-xl: 1.5rem;
+}
+@layer utilities {
+  /* Chrome, Safari aur Opera ke liye scrollbar chupao */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  /* Firefox, IE aur Edge ke liye scrollbar chupao */
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
